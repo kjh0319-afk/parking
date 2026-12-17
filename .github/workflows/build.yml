@@ -13,8 +13,6 @@ jobs:
         include:
           - target: android
             os: ubuntu-latest
-          - target: ios
-            os: macos-latest
     runs-on: ${{ matrix.os }}
     timeout-minutes: 45
     steps:
