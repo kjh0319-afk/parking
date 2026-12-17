@@ -1,0 +1,10 @@
+.dart_tool/
+.packages
+build/
+android/
+ios/
+*.jks
+*.keystore
+*.p12
+*.mobileprovision
+__pycache__/
